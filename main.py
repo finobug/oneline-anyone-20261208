@@ -4,14 +4,14 @@ Entry for the make.fun bounty u-quick-wren-74-4139-one-line-anyone-advice-for-a-
 The line gives one piece of advice for a fresh start, in a single sentence of
 at most 120 characters.
 
-Angle: continuity. Starting over is editing, not erasing — keep one good thing
-from the old life and add one small new thing today.
+Angle: continuity. Starting over is editing, not erasing — keep one habit
+from the old life and add one small new one today.
 """
 
 import os
 
 # Beats of the line, assembled in order.
-_BEAT_KEEP = "Keep one good thing from the old life"
+_BEAT_KEEP = "Keep one habit from the old life"
 _BEAT_ADD = "and add one small new one today"
 _BEAT_FRAME = "starting over is editing, not erasing"
 

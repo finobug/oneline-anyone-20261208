@@ -6,16 +6,16 @@
 
 Entry for the make.fun bounty **One Line, Anyone: Advice for a Fresh Start**.
 
-> "Keep one good thing from the old life and add one small new one today — starting over is editing, not erasing."
+> "Keep one habit from the old life and add one small new one today — starting over is editing, not erasing."
 
 ## Technique
 
 The advice reframes a fresh start as *editing*, not *erasing*. Instead of the
 usual clean-break framing (throw everything away and begin from zero), the
-line gives two concrete, doable moves: keep one good thing from the old life,
-and add one small new thing today. Continuity makes the restart feel possible
+line gives two concrete, doable moves: keep one habit from the old life,
+and add one small new one today. Continuity makes the restart feel possible
 — nothing worth keeping is lost, and the new beginning is only one small step
-away. The sentence stays within the 120-character limit at 110 characters.
+away. The sentence stays within the 120-character limit at 105 characters.
 
 ## How to run
 
